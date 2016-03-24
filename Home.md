@@ -1,3 +1,3 @@
 Welcome to the Battleship wiki!
 
-![](/image/mybattleship.jpg)
+![](/images/mybattleship.jpg)
