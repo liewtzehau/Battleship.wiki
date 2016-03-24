@@ -39,6 +39,7 @@ It is a turn based game. The gameplay is very simple.
 The screens present on Battleship include four grids, two for each player. The grids are in a square shape with 10×10 small squares in the grid. These 10x10 individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records his/her own shots.
 
 ![](wiki/images/battlegrid.png)
+<br/>
 The image above shows a typical pen-and-paper version of the game, showing the large "primary" grid and the smaller "tracking" grid.
 
 The in-game interaction of players related to user interface is strongly affected by both the primary and tracking grid. As these grids are marked by letters and numbers which are similar to the x and y coordinates, players can accurately determine a certain grid just by knowing the “coordinates”, eg. G9.
