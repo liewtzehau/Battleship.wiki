@@ -43,7 +43,13 @@ The image above shows a typical pen-and-paper version of the game, showing the l
 
 The in-game interaction of players related to user interface is strongly affected by both the primary and tracking grid. As these grids are marked by letters and numbers which are similar to the x and y coordinates, players can accurately determine a certain grid just by knowing the “coordinates”, eg. G9.
 
-###
+## Assets
+### To play with your friend, you need:
+1. Ship's pieces
+2. 2 papers (For players to placing their ship)
+3. pen/pencil (to draw the map, and mark-out the position)
+4. wall (block the sight of both map)
+5. Timer (if needed)
 
 
 From local
