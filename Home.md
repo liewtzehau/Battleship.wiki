@@ -1,4 +1,12 @@
-Welcome to the Battleship wiki!
+# Welcome to the Battleship wiki!
+
+## Team and 
+
+### casc
+
+
+
+
 
 From local
 ![](wiki/images/mybattleship.jpg)
