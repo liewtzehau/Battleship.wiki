@@ -3,6 +3,7 @@ Welcome to the Battleship wiki!
 From local
 ![](wiki/images/mybattleship.jpg)
 ![](wiki/images/BTship.jpg)
+![](wiki/images/battleship.jpg)
 
 
 
