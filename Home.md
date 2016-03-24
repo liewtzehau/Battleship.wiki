@@ -1,4 +1,11 @@
 Welcome to the Battleship wiki!
 
+From local
 ![](wiki/images/mybattleship.jpg)
 ![](wiki/images/BTship.jpg)
+
+
+
+
+From website url
+![](http://vignette3.wikia.nocookie.net/icehockey/images/1/11/KellyPengins3.jpg/revision/latest?cb=20130413034151)
