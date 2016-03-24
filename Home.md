@@ -46,14 +46,22 @@ The in-game interaction of players related to user interface is strongly affecte
 
 ## Assets
 Images:
+
 1. Images of different ship's pieces
+
 2. Map
+
 3. Background Image
 
+
 Audio:
+
 1. Background Sound
+
 2. Start& Finish& Win& Lose game sound
+
 3. Miss hit & hit-ed sound
+
 4. Ship-destroy's sound
 
 
