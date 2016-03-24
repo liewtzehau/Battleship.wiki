@@ -1,7 +1,7 @@
 # Welcome to the Battleship wiki!
 
 ### Teams 
-
+Game Name: Battleship
 Team member: Liew Tze Hau, Wong Sie Nguong, Victor Chin, Isteak Ahamed
 
 
