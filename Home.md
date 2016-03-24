@@ -4,7 +4,7 @@ From local
 ![](wiki/images/mybattleship.jpg)
 ![](wiki/images/BTship.jpg)
 ![](wiki/images/battleship.jpg)
-
+![](wiki\images\battleshipimage.png)
 
 
 
