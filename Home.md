@@ -25,15 +25,22 @@ Battleship (also Battleships or Sea Battle) is a guessing game for two players. 
 
 
 ### Gameplay:
-It is a turn based game. The gameplay is very simple.
 1. You get a map of the sea (divided into rows and columns) where you have to place your ships. Similarly your opponent will also get a map of the sea where he/she will place his/her ships.
-2. once the ships are placed, you will be asked if you want to start the match.
-3. when you start, the first turn will be given randomly between you or your opponent.
-4. The task is to find out where your opponent has placed his or her ship. 
-5. If you correctly guess a row-column coordinate there a part of the ship lies, you get another chance. 
+
+2. Once the ships are placed, you will be asked if you want to start the match.
+
+3. When you start, the first turn will be given randomly between you or your opponent.
+
+4. The task is to find out where your opponent has placed his or her ship.
+ 
+5. If you correctly guess a row-column coordinate there a part of the ship lies, you get another chance.
+ 
 6. If you are unable to pin point the grid, the turn goes to your opponent.
-7. The game will continue until one of you correctly uncover all the ship of the opponent. 
+
+7. The game will continue until one of you correctly uncover all the ship of the opponent.
+ 
 8. The score will be based on the accuracy of your guess, i.e. the number of accurate guess/number of guess.
+
 
 ![](wiki/images/Battleship_game_board.svg.png) 
 
