@@ -20,13 +20,14 @@ Battleship (also Battleships or Sea Battle) is a guessing game for two players. 
 1.  click start games.<br>
 ![](wiki/images/StartGame1.jpg)
 1.  You Need to select either single player or two player. If you want to play multiplayer through online you can select online Multiplayer.
-![](wiki/images/SelectPlayer.jpg)
+![](wiki/images/Select Player.jpg)
 1.  You can select mode either easy, normal and difficult.
 ![](wiki/images/mode.jpg)
 1.  The game start.
 1.  You need to arrange your ship in you area.
-![](wiki/images/Set Up.jpg)
-
+![](wiki/images/Set Ship.jpg)
+1.  After Game end. Player can select Play again or continue.
+![](wiki/images/Set End.jpg)
 
 ### Gameplay:
 1. You get a map of the sea (divided into rows and columns) where you have to place your ships. Similarly your opponent will also get a map of the sea where he/she will place his/her ships.
