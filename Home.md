@@ -27,7 +27,7 @@ Battleship (also Battleships or Sea Battle) is a guessing game for two players. 
 1.  You need to arrange your ship in you area.<br>
 ![](wiki/images/Set Ship.jpg)
 1.  After Game end. Player can select Play again or continue.<br>
-![](wiki/images/Set End.jpg)
+![](wiki/images/End Game.jpg)
 
 ### Gameplay:
 1. You get a map of the sea (divided into rows and columns) where you have to place your ships. Similarly your opponent will also get a map of the sea where he/she will place his/her ships.
