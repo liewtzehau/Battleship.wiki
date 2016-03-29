@@ -14,16 +14,18 @@ Battleship (also Battleships or Sea Battle) is a guessing game for two players. 
 
 ### Game Screen and Flow 
 ![](wiki/images/Flow.png)
-![](wiki/images/StartGame.jpg)
+
 
 ### Mobile version battleship Games flow
 1.  click start games.
-
-
+![](wiki/images/StartGame1.jpg)
 1.  You Need to select either single player or two player. If you want to play multiplayer through online you can select online Multiplayer.
+![](wiki/images/SelectPlayer.jpg)
 1.  You can select mode either easy, normal and difficult.
+![](wiki/images/mode.jpg)
 1.  The game start.
 1.  You need to arrange your ship in you area.
+![](wiki/images/Set Up.jpg)
 
 
 ### Gameplay:
