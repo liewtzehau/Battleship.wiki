@@ -1,4 +1,6 @@
 ````# Welcome to the Battleship wiki!
+***
+
 
 ### Teams 
 
@@ -13,10 +15,10 @@ Battleship (also Battleships or Sea Battle) is a guessing game for two players. 
 
 
 ### Game Screen and Flow 
-![](wiki/images/Flow.png)
+![](wiki/images/Flow.png##)
 
 
-### Mobile version battleship Games flow
+# Mobile version battleship Games flow
 1.  click start games.<br>
 ![](wiki/images/StartGame1.jpg)
 1.  You Need to select either single player or two player. If you want to play multiplayer through online you can select online Multiplayer.<br>
@@ -85,7 +87,3 @@ Audio:
 ![](wiki/images/battleshipimage.png)
 
 
-
-From website url
-> ![](http://vignette3.wikia.nocookie.net/icehockey/images/1/11/KellyPengins3.jpg/revision/latest?cb=20130413034151)
--->
