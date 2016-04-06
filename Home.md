@@ -80,9 +80,20 @@ Audio:
 4. Ship-destroy's sound
 
 
+## Bugs
+1. if you want to select a grid, you have to click 3 blocks above that.
+2. no ship rotation button.
+3. only 2 direction button, there should be 2 more.
+4. once you place the ship, the play button does not work.
+5. once you start the game, there are not exit or reset button.
+
+## Extension ideas
+1. Add rotate button while placing ship
+2. Add exit or reset button instead of user press escape button.
+
+
 <!--From local
 ![](wiki/images/mybattleship.jpg)
 ![](wiki/images/BTship.jpg)
 ![](wiki/images/battleship.jpg)
 ![](wiki/images/battleshipimage.png) -->
-
