@@ -79,6 +79,13 @@ Audio:
 
 4. Ship-destroy's sound
 
+## List of functional issues discovered and documented 
+1. src/DeploymentController.cs - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
+2. src/model/AIOption.cs - Selecting a difficulty makes no difference to the game-play.
+3. src/model/AIMediumPlayer.cs - Doesn't work, AI difficulty stays the same as default.
+4. src/model/AIHardPlayer.cs - Doesn't work, same as 2.
+5. src/model/Direction.cs - Difficulty with changing ship directions while placing them, and sometimes cannot even change at all.
+
 ## List of any files not being used (if any)
 1. src/model/AIHardPlayer.cs - The hard difficulty cannot be selected
 2. src/model/AIMediumPlayer.cs - The medium difficulty cannot be selected
