@@ -80,112 +80,15 @@ Audio:
 4. Ship-destroy's sound
 
 ## List all files description
-DeploymentController
-- HandleDeploymentInput
-- HandleDeploymentInput
-- DrawDeployment
-- GetShipMouseIsOver
-
-DiscoveryController
-- HandleDiscoveryInput
-- DoAttack
-- DrawDiscovery
-
-EndingGameController
-- DrawEndOfGame
-- HandleEndOfGameInput
-
-GameController
-- CurrentState
-- HumanPlayer
-- ComputerPlayer
-- StartGame
-- EndGame
-- GridChanged
-- PlayHitSequence
-- PlayMissSequence
-- AttackCompleted
-- EndDeployment
-- Attack
-- AIAttack
-- CheckAttackResult
-- HandleUserInput
-- DrawScreen
-- AddNewState
-- SwitchState
-- EndCurrentState
-- SetDifficulty
-
-GameLogic
-- Main
-
-GameResources
-- LoadFonts
-- LoadImages
-- LoadSounds
-- LoadMusic
-- GameFont
-- GameImage
-- GameSound
-- GameMusic
-- LoadResources
-- ShowLoadingScreen
-- PlaySwinGameIntro
-- ShowMessage
-- EndLoadingScreen
-- NewFont
-- NewImage
-- NewTransparentColorImage
-- NewTransparentColourImage
-- NewSound
-- NewMusic
-- FreeFonts
-- FreeImages
-- FreeSounds
-- FreeMusic
-- FreeResources
-
-GameState
-- Score
-- _Scores
-- LoadScores
-- SaveScores
-- DrawHighScores
-- HandleHighScoreInput
-- ReadHighScore
-
-MenuController
-- _menuStructure
-- HandleMainMenuInput
-- HandleSetupMenuInput
-- HandleGameMenuInput
-- HandleMenuInput
-- DrawMainMenu
-- DrawGameMenu
-- DrawSettings
-- DrawButtons
-- IsMouseOverButton
-- IsMouseOverMenu
-- PerformMenuAction
-- PerformMainMenuAction
-- PerformSetupMenuAction
-- PerformGameMenuAction
-
-UtilityFunctions
-- IsMouseInRectangle
-- DrawField
-- DrawSmallField
-- DrawCustomField
-- _message
-- DrawMessage
-- DrawBackground
-- AddExplosion
-- AddSplash
-- _Animations
-- AddAnimation
-- UpdateAnimations
-- DrawAnimations
-- DrawAnimationSequence
+DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
+DiscoveryController : this file use to handle discovery input.
+EndingGameController : To handle end game input.
+GameController : use to handle user input
+GameLogic- Main
+GameResources : to load and show font , images , sound  and music.
+GameState : use to load and save score.
+MenuController : handle main menu input.
+UtilityFunctions : thi file use to fraw the field, background and animation.
 
 ## List of functional issues discovered and documented 
 1. src/DeploymentController.vb - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
