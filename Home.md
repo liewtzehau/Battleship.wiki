@@ -189,15 +189,15 @@ UtilityFunctions
 
 ## List of functional issues discovered and documented 
 1. src/DeploymentController.cs - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
-2. src/model/AIOption.cs - Selecting a difficulty makes no difference to the game-play.
-3. src/model/AIMediumPlayer.cs - Doesn't work, AI difficulty stays the same as default.
-4. src/model/AIHardPlayer.cs - Doesn't work, same as 2.
+2. src/model/AIOption.cs - Selecting a different difficulty level makes no difference to the game-play.
+3. src/model/AIMediumPlayer.cs - Doesn't work, AI difficulty stays the same as default after selecting.
+4. src/model/AIHardPlayer.cs - Doesn't work, same as 3.
 5. src/model/Direction.cs - Difficulty with changing ship directions while placing them, and sometimes cannot even change at all.
 
 ## List of any files not being used (if any)
-1. src/model/AIHardPlayer.cs - The hard difficulty cannot be selected
-2. src/model/AIMediumPlayer.cs - The medium difficulty cannot be selected
-3. src/model/AIOption.cs - Since these difficulties cannot be selected, it makes no difference to the AI gameplay, thus          causing this file to be useless.
+1. src/model/AIHardPlayer.cs - Selecting the hard difficulty does not make the game harder, stays default.
+2. src/model/AIMediumPlayer.cs - Selecting the medium difficulty makes no difference to the game-play, same as 1.
+3. src/model/AIOption.cs - Since these different difficulties cannot be selected, it makes no difference to the AI gameplay, thus          causing this file to be useless.
 
 ## Bugs
 1. if you want to select a grid, you have to click 3 blocks above that.
