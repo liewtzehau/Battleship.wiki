@@ -79,6 +79,10 @@ Audio:
 
 4. Ship-destroy's sound
 
+## List of any files not being used (if any)
+1. src/model/AIHardPlayer.cs - The hard difficulty cannot be selected
+2. src/model/AIMediumPlayer.cs - The medium difficulty cannot be selected
+3. src/model/AIOption.cs - Since these difficulties cannot be selected, it makes no difference to the AI gameplay, thus          causing this file to be useless.
 
 ## Bugs
 1. if you want to select a grid, you have to click 3 blocks above that.
