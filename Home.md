@@ -89,6 +89,22 @@ GameResources : to load and show font , images , sound  and music.
 GameState : use to load and save score.
 MenuController : handle main menu input.
 UtilityFunctions : thi file use to fraw the field, background and animation.
+AIHardPlayer： is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
+AIMediumPlayer： is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+AIOption ： The different AI levels.
+AIPlayer ：is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
+AttackResult： gives the result after a shot has been made.
+BattleShipsGame： controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. 
+direction： the ship can be oriented.
+ISeaGrid:defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
+player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
+ResultOfAttack： The result of an attack.
+SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
+SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+Ship: all the details about itself.example ,the shipname,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+ShipName :The names of all of the ships in the gam
+Tile ： knows its location on the grid, if it is a ship and if it has been shot before
+TileView： The values that are visable for a given tile.
 
 ## List of functional issues discovered and documented 
 1. src/DeploymentController.vb - Deploying a ship on a certain grid needs to be clicked 3 blocks above the said grid.
