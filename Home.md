@@ -80,30 +80,30 @@ Audio:
 4. Ship-destroy's sound
 
 ## List all files description
-1. 1.DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
-1. 2.DiscoveryController : this file use to handle discovery input.
-1. 3.EndingGameController : To handle end game input.
-1. 4.GameController : use to handle user input
-1. 5.GameLogic- Main
-1. 6.GameResources : to load and show font , images , sound  and music.
-1. 7.GameState : use to load and save score.
-1. 8.MenuController : handle main menu input.
-1. 9.UtilityFunctions : thi file use to fraw the field, background and animation.
-1. 10.AIHardPlayer： is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
-1. 11.AIMediumPlayer： is a type of AIPlayer where it will try and destroy a ship if it has found a ship
-1. 12.AIOption ： The different AI levels.
-1. 13.AIPlayer ：is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
-1. 14.AttackResult： gives the result after a shot has been made.
-1. 15.BattleShipsGame： controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. 
-1. 16.direction： the ship can be oriented.
-1. 17.ISeaGrid:defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
-1. 18.player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
-1. 19.ResultOfAttack： The result of an attack.
-1. 20.SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
-1. 21.SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
-1. 22.Ship: all the details about itself.example ,the shipname,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
-1. 23.ShipName :The names of all of the ships in the gam
-1. 24.Tile ： knows its location on the grid, if it is a ship and if it has been shot before
+1. DeploymentController : This file use to handle deployment input and draw deployment. can get ship then mouse click.
+1. DiscoveryController : this file use to handle discovery input.
+1. EndingGameController : To handle end game input.
+1. GameController : use to handle user input
+1. GameLogic- Main
+1. GameResources : to load and show font , images , sound  and music.
+1. GameState : use to load and save score.
+1. MenuController : handle main menu input.
+1. UtilityFunctions : thi file use to fraw the field, background and animation.
+1. AIHardPlayer： is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship.
+1. AIMediumPlayer： is a type of AIPlayer where it will try and destroy a ship if it has found a ship
+1. AIOption ： The different AI levels.
+1. AIPlayer ：is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles
+1. AttackResult： gives the result after a shot has been made.
+1. BattleShipsGame： controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. 
+1. direction： the ship can be oriented.
+1. ISeaGrid:defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
+1. player : has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.
+1. ResultOfAttack： The result of an attack.
+1. SeaGrid ：The SeaGrid is the grid upon which the ships are deployed.
+1. SeaGridAdapter : allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+1. Ship: all the details about itself.example ,the shipname,size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+1. ShipName :The names of all of the ships in the gam
+1. Tile ： knows its location on the grid, if it is a ship and if it has been shot before
 1. TileView： The values that are visable for a given tile.
 
 ## List of functional issues discovered and documented 
